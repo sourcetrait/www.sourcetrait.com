@@ -17,6 +17,8 @@
 - Common
 - UENV
 - SysBox
+- OptZst
+- SrCert
 - Grammar MCP
 - Gram 大语言模型治理
 - InfraQueue
