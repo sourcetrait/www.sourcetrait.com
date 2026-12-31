@@ -1,44 +1,25 @@
-# SourceTrait
-> Portable. Extendable. Freedom.
+# 源特质
+> 可移植。可扩展。自由。
 
-SourceTrait is an open-source software studio with a focus on productivity
-and development kits.
+## 开箱即用的软件工作室
+源特质为软件工作室提供一套完整的开源生态系统，
+注重团队的自主性，支持在线与离线相结合的工作模式。
 
-## Projects
+## 平台
+- 基础设施
+- 开发流水线
+- 软件发布
+- 组织管理
+- 财务会计
+- 客户订阅
 
-### SourceTrait Common
-Our common Rust library that we use internally.
-
-#### Links
-- [GitHub](https://github.com/sourcetrait/common)
-
-## Projects (Early Development)
-
-### SourceTrait Grammar
-Our LLM toolkit.
-
-Provides common governance between Claude and ChatGPT for use in Podman
-containers based on Fedora Toolbx.
-
-Ships the Grammar MCP which uses the latest Nushell as the primary scripting
-and shell language.
-
-#### Links
-- [GitHub](https://github.com/sourcetrait/grammar)
-
-### SourceTrait Jab
-RISC-V assembly kernel and SDK.
-
-Intended to be ran with a gamepad via either QEMU emulation on
-Linux / MacOS / Windows or on native RVA23 compliant hardware.
-
-Intentionally standardizes low-resource system specifications to reach a
-broader audience via emulation and to simplfy game development.
-
-Targeted towards LLM-assisted development and distribution of open-source
-games written entirely in RISC-V assembly.
-
-#### Links
-- [GitHub](https://github.com/sourcetrait/jab)
-- [Website](https://jab.computer) (Currently redirects to GitHub)
-
+## 组件
+- Common
+- UENV
+- SysBox
+- Grammar MCP
+- Gram 大语言模型治理
+- InfraQueue
+- Leviathan
+- LowKick
+- Jab
