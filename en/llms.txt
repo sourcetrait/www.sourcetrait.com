@@ -10,7 +10,9 @@ with a focus on independence and hybrid online-offline capabilities.
 - Development Pipeline
 - Software Publishing
 - Organizational Management
+- Filing
 - Accounting
+- Backups
 - Customer Subscriptions
 
 ## Components
